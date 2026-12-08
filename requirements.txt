@@ -1,6 +1,6 @@
 # Pinned runtime dependencies for the Docker image (tested versions).
 # Regenerate with: make lock
-boto3==1.44.7
+boto3==1.44.19
 botocore==1.44.18
 certifi==2026.11.20
 charset-normalizer==3.5.3
